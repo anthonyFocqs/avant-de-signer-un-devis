@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anthonyfocqs.github.io/avant-de-signer-un-devis/sitemap.xml
